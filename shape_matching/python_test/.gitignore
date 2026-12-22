@@ -1,0 +1,6 @@
+build/
+output/
+__pycache__/
+line2dup/*.pyd
+line2dup/*.so
+line2dup/*.dll

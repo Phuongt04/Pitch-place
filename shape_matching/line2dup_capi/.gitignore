@@ -1,0 +1,5 @@
+build/
+bin/
+csharp/*/bin/
+csharp/*/obj/
+csharp/Demo/output/

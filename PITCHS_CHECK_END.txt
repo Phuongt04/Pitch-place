@@ -1,0 +1,47 @@
+' Read-only check of taught Z and R. No socket or motion commands.
+program
+    dim expectedDrop as location of xyzr
+    expectedDrop = #{0,0,-160,-3.1}
+    print "END1 Z, R:"
+    print END1{3}
+    print END1{4}
+    if END1{3} <> expectedDrop{3} then
+        print "END1: Z mismatch, delta:"
+        print END1{3} - expectedDrop{3}
+    end if
+    if END1{4} <> expectedDrop{4} then
+        print "END1: R mismatch, delta:"
+        print END1{4} - expectedDrop{4}
+    end if
+    if END1{3} = expectedDrop{3} and END1{4} = expectedDrop{4} then
+        print "END1: Z and R match"
+    end if
+    print "END2 Z, R:"
+    print END2{3}
+    print END2{4}
+    if END2{3} <> expectedDrop{3} then
+        print "END2: Z mismatch, delta:"
+        print END2{3} - expectedDrop{3}
+    end if
+    if END2{4} <> expectedDrop{4} then
+        print "END2: R mismatch, delta:"
+        print END2{4} - expectedDrop{4}
+    end if
+    if END2{3} = expectedDrop{3} and END2{4} = expectedDrop{4} then
+        print "END2: Z and R match"
+    end if
+    print "END3 Z, R:"
+    print END3{3}
+    print END3{4}
+    if END3{3} <> expectedDrop{3} then
+        print "END3: Z mismatch, delta:"
+        print END3{3} - expectedDrop{3}
+    end if
+    if END3{4} <> expectedDrop{4} then
+        print "END3: R mismatch, delta:"
+        print END3{4} - expectedDrop{4}
+    end if
+    if END3{3} = expectedDrop{3} and END3{4} = expectedDrop{4} then
+        print "END3: Z and R match"
+    end if
+end program
